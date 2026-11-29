@@ -276,7 +276,7 @@
   components:
     - type: Gun #Mobs currently cannot bolt a gun, so we have to simulate them firing it
       minAngle: 10
-      maxAngle: 22  #get it? 22lr
+      maxAngle: 22
       angleIncrease: 4
       angleDecay: 4
       fireRate: 3.0
